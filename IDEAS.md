@@ -97,3 +97,9 @@ Ideas waiting to become Posts. The `capture-idea` skill adds them, the `write-po
 - **Said:** One more idea related to local AI. What about local voice, meaning local full-duplex voice models. Do some research on the state of those models and what is possible today on a M-Series Macbook
 - **Links:** none
 - **Notes:** Related to the Local AI series; could become one of its Posts. Research notes: `docs/research/local-full-duplex-voice.md`.
+
+### Agent substrate
+
+- **Captured:** 2026-11-27
+- **Said:** Add a blog post on agent substrate to the ideas.
+- **Links:** none
