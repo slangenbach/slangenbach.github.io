@@ -50,19 +50,6 @@ Ideas waiting to become Posts. The `capture-idea` skill adds them, the `write-po
 
 ## FPE
 
-### Google DeepMind podcast with Hannah Fry
-
-- **Captured:** 2026-11-25
-- **Said:** The Google Deepmind Podcast with Hannah Fry for FPE
-- **Links:** none
-
-### Lex Fridman Podcast episode with AI 2027, AI 2040 and Europe 2031
-
-- **Captured:** 2026-12-03
-- **Said:** Add an FPE note for https://podcasts.apple.com/de/podcast/lex-fridman-podcast/id1434243584?l=en-GB&i=1000805143809 and https://ai-2027.com/  and https://ai-2040.com/ and https://europe2031.ai/
-- **Links:** https://podcasts.apple.com/de/podcast/lex-fridman-podcast/id1434243584?l=en-GB&i=1000805143809, https://ai-2027.com/, https://ai-2040.com/, https://europe2031.ai/, https://podcasts.apple.com/gb/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683
-- **Notes:** Added 2026-12-04, said: "add this episode on the DeepMind podcast, it fits the topic well: https://podcasts.apple.com/gb/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683"
-
 ## CMT
 
 ## Standalone
