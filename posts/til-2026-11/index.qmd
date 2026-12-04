@@ -2,7 +2,7 @@
 title: "Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp"
 description: "This month I learned: November 2026 edition"
 date: "2026-12-04"
-categories: [this-month-i-learned]
+categories: [this-month-i-learned, ai]
 draft: false
 ---
 
@@ -13,9 +13,9 @@ draft: false
 
 ## Pi Virtual Models using local decision models in llama.cpp
 
-[Virtual Models][1] in [Pi][2] let you select a single model acting as a router, picking the actual model for each request, for example a small model for quick questions and a large one for hard problems. Because of the limited resources of my MacBook Air M2, mine uses [Liquid AI's][6] [d1 Omni][7] as a local [decision model][3], served via [llama.cpp][8]. It routes each request to [LFM3 Omni][9] running locally as the small model, to [Mistral Small 4][10] as the medium model or to [GLM-5.3][11] as the large one, always via [OpenRouter EU][12].
+[Virtual Models][1] in [Pi][2] let you select a single model acting as a router, picking the actual model for each request, for example a small model for quick questions and a large one for hard problems. Because of the limited resources of my MacBook Air M2, mine uses [Liquid AI's][6] [d1 Omni][7] as a local [decision model][3], served via [llama.cpp][8]. It routes each request to **either** [LFM3 Omni][9] running locally for *easy*, to [Mistral Small 4][10] for *medium* or to [GLM-5.3][11] for *hard* tasks, always via [OpenRouter EU][12]. If the decision model is unsure where to route to, meaning it's confidence score does not pass a certain threshold, it falls back *medium* automatically.
 
-## NVIDIA OpenShell
+## NVIDIA OpenShell and 1Password integration
 
 [NVIDIA OpenShell][4] is an open-source runtime that puts AI agents like Claude Code or Codex in sandboxes, where policies control which files and network hosts the agent can reach. I ran Pi in it. A sandbox is a great way to overcome [security theater][13] and actually control what your agent can and can't do. The nice thing about the [1Password integration][5] is that secrets stay entirely in 1Password: the agent inside only ever sees placeholders, and OpenShell's gateway swaps in the real values for requests to hosts you approved.
 
