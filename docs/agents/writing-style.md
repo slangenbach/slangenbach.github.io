@@ -21,10 +21,12 @@ Sources: the published Posts (`draft: false`) and the About page. Drafts on `mai
   - **Title:** the items' names, joined with commas and "and". Example: "Pi, Data-Intensive Applications and OpenCode".
   - **Description:** fixed per Series, for example "This month I learned: March 2026 edition". The templates in `posts/_templates/` hold it.
   - **TL;DR:** bullets, one per item, each with a link. FPE bullets name the guest and show: "[Building Pi][1] with Mario Zechner and Armin Ronacher".
+  - **TIL sections:** say what the thing is and what Stefan did with it. No closing "it matters to me because…" sentence, and no model IDs or config strings in the prose.
   - **FPE sections:** the heading is the episode's title, shortened when it is long: "Danger of AI SuperIntelligence". Refer to an episode by number as "episode 506", not "#506".
   - **Sections:** one `##` section per item, in TL;DR order. TIL sections run one paragraph, FPE and CMT sections one to three sentences.
   - **Intro (optional):** a Series Post may open with one paragraph on why the Series exists (see FPE April 2026, CMT November 2026).
 - **Standalone Post with an argument:** a TL;DR of one or two sentences, then `##` sections. Keep it under 400 words unless Stefan asks for more.
+- **Titles** keep each item's own case and use lowercase for generic terms: "Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp".
 - **Headings:** sentence case, plain nouns: "Quarto", "Small Language Models", "Building OpenCode".
 - **Length:** never longer than Stefan's longest Post of the same shape. A short draft is better than a padded one.
 
@@ -32,6 +34,7 @@ Sources: the published Posts (`draft: false`) and the About page. Drafts on `mai
 
 - **Link every tool, person, organisation, book and episode** the first time it appears, usually on the name itself.
 - **Reference style:** `[Quarto][1]` in the text, with all definitions at the bottom of the file after two blank lines, numbered in order of first use.
+- **One link per thing.** Skip secondary links like an announcement next to the docs. Do link a term a reader may not know, such as [security theater][13] to Wikipedia.
 - **Reuse a number** when the same target comes up again, also in the TL;DR.
 - **Internal links** point at the other Post's file: `[Cult Repo's][8]` with `[8]: ../cult-repo-movies/index.qmd`.
 - **Podcast hosts** are linked through their show, not a personal page: "[Google DeepMind: The Podcast][7], Hannah Fry talks with…".
