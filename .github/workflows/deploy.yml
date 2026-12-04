@@ -2,8 +2,23 @@ on:
   workflow_dispatch:
   push:
     branches: main
+    # Skip deploys when only files the site never renders change.
+    # A push that also touches a rendered file still deploys.
+    paths-ignore:
+      - "*.md" # root only: AGENTS.md, IDEAS.md, GLOSSARY.md, README.md
+      - "docs/**"
+      - ".claude/**"
+      - ".github/dependabot.yml"
+      - ".gitignore"
+      - "taskfile.yml"
 
 name: Publish website
+
+# One deploy at a time. A newer push replaces a deploy still waiting to start;
+# a deploy already publishing runs to the end, so gh-pages is never left half-pushed.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
 
 jobs:
   deploy:
