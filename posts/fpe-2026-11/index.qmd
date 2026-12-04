@@ -1,9 +1,9 @@
 ---
-title: "Daniel Kokotajlo and AI economic growth"
+title: "Danger of AI SuperIntelligence and how AI affects economic growth"
 description: "Favorite podcast episodes: November 2026 edition"
-date: "YYYY-MM-DD"
+date: "2026-12-04"
 categories: [favorite-podcast-episodes, ai]
-draft: true
+draft: false
 ---
 
 ## TL;DR
@@ -11,9 +11,9 @@ draft: true
 - [Danger of AI Superintelligence and the Future of Human Civilization][1] with Daniel Kokotajlo and Lex Fridman
 - [Reading between the data: AI & economic growth][2] with Alex Imas and Hannah Fry
 
-## AI 2027 and beyond
+## Danger of AI SuperIntelligence
 
-In #506 of the [Lex Fridman Podcast][3], [Daniel Kokotajlo][1], an ex-OpenAI researcher, talks about his scenarios of where AI takes us. The more I listened, the less fringe and the more thought-provoking his scenarios became, and after reading Europe 2031 his words really resonated with me. I'm still undecided on how likely they are, but they are worth thinking about:
+In episode 506 of the [Lex Fridman Podcast][3], [Daniel Kokotajlo][1], an ex-OpenAI researcher, talks about his scenarios of where AI takes us. The more I listened, the less fringe and the more thought-provoking his scenarios became - especially after reading the [Europe 2031][6] scenario. His words really resonated with me. I'm still undecided on how likely they are, but they are worth thinking about:
 
 - [AI 2027][4]: his AI Futures Project's scenario of superhuman AI arriving by 2027.
 - [AI 2040][5]: the follow-up from the same team, with a later timeline.
@@ -21,9 +21,9 @@ In #506 of the [Lex Fridman Podcast][3], [Daniel Kokotajlo][1], an ex-OpenAI res
 
 ## Reading between the data
 
-On [Google DeepMind: The Podcast][7], [Hannah Fry][8] talks with [Alex Imas][9] about the economic impact of the AI revolution, from productivity and Solow's paradox to entry-level jobs. A nice extension of the theme.
+On [Google DeepMind: The Podcast][7], Hannah Fry talks with [Alex Imas][9] about the economic impact of the AI revolution, from productivity and Solow's paradox to entry-level jobs. A nice extension of the theme.
 
-My takeaway: massive change is coming, for better or worse.
+The takeaway: Massive change is coming, for better or worse.
 
 
 [1]: https://lexfridman.com/daniel-kokotajlo
@@ -33,5 +33,4 @@ My takeaway: massive change is coming, for better or worse.
 [5]: https://ai-2040.com/
 [6]: https://europe2031.ai/
 [7]: https://deepmind.google/the-podcast/
-[8]: https://www.hannahfry.co.uk/
 [9]: https://institute.deepmind.com/essays/the-economics-of-intelligence/
