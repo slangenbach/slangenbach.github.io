@@ -21,7 +21,7 @@ In episode 506 of the [Lex Fridman Podcast][3], [Daniel Kokotajlo][1], an ex-Ope
 
 ## Reading between the data
 
-On [Google DeepMind: The Podcast][7], Hannah Fry talks with [Alex Imas][9] about the economic impact of the AI revolution, from productivity and Solow's paradox to entry-level jobs. A nice extension of the theme.
+On [Google DeepMind: The Podcast][7], Hannah Fry talks with [Alex Imas][8] about the economic impact of the AI revolution, from productivity and Solow's paradox to entry-level jobs. A nice extension of the theme.
 
 The takeaway: Massive change is coming, for better or worse.
 
@@ -33,4 +33,4 @@ The takeaway: Massive change is coming, for better or worse.
 [5]: https://ai-2040.com/
 [6]: https://europe2031.ai/
 [7]: https://deepmind.google/the-podcast/
-[9]: https://institute.deepmind.com/essays/the-economics-of-intelligence/
+[8]: https://institute.deepmind.com/essays/the-economics-of-intelligence/
