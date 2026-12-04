@@ -1,0 +1,36 @@
+---
+title: "Danger of AI SuperIntelligence and how AI affects economic growth"
+description: "Favorite podcast episodes: November 2026 edition"
+date: "2026-12-04"
+categories: [favorite-podcast-episodes, ai]
+draft: false
+---
+
+## TL;DR
+
+- [Danger of AI Superintelligence and the Future of Human Civilization][1] with Daniel Kokotajlo and Lex Fridman
+- [Reading between the data: AI & economic growth][2] with Alex Imas and Hannah Fry
+
+## Danger of AI SuperIntelligence
+
+In episode 506 of the [Lex Fridman Podcast][3], [Daniel Kokotajlo][1], an ex-OpenAI researcher, talks about his scenarios of where AI takes us. The more I listened, the less fringe and the more thought-provoking his scenarios became - especially after reading the [Europe 2031][6] scenario. His words really resonated with me. I'm still undecided on how likely they are, but they are worth thinking about:
+
+- [AI 2027][4]: his AI Futures Project's scenario of superhuman AI arriving by 2027.
+- [AI 2040][5]: the follow-up from the same team, with a later timeline.
+- [Europe 2031][6]: a separate scenario of Europe sliding into irrelevance if it doesn't build its own AI capacity.
+
+## Reading between the data
+
+On [Google DeepMind: The Podcast][7], Hannah Fry talks with [Alex Imas][9] about the economic impact of the AI revolution, from productivity and Solow's paradox to entry-level jobs. A nice extension of the theme.
+
+The takeaway: Massive change is coming, for better or worse.
+
+
+[1]: https://lexfridman.com/daniel-kokotajlo
+[2]: https://podcasts.apple.com/gb/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683
+[3]: https://lexfridman.com/podcast/
+[4]: https://ai-2027.com/
+[5]: https://ai-2040.com/
+[6]: https://europe2031.ai/
+[7]: https://deepmind.google/the-podcast/
+[9]: https://institute.deepmind.com/essays/the-economics-of-intelligence/

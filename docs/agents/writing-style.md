@@ -33,6 +33,7 @@ Sources: the published Posts (`draft: false`) and the About page. Drafts on `mai
 - **Reference style:** `[Quarto][1]` in the text, with all definitions at the bottom of the file after two blank lines, numbered in order of first use.
 - **Reuse a number** when the same target comes up again, also in the TL;DR.
 - **Internal links** point at the other Post's file: `[Cult Repo's][8]` with `[8]: ../cult-repo-movies/index.qmd`.
+- **Episodes** link to the episode's own page on the show's site (`lexfridman.com/<guest>`) when it exists, otherwise to Apple Podcasts. Never to YouTube.
 - **Videos** use the shortcode `{{< video https://www.youtube.com/embed/… >}}` instead of a link.
 - **Check every link** before committing: it has to resolve, and it has to say what the sentence claims.
 
