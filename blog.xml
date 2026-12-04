@@ -58,6 +58,38 @@
   <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp</title>
+  <link>https://stefan.langenbach.online/posts/til-2026-11/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="tldr" class="level2">
+<h2 class="anchored" data-anchor-id="tldr">TL;DR</h2>
+<ul>
+<li><a href="https://docs.pi.dev/latest/virtual-models">Virtual Models</a> in <a href="https://pi.dev/">Pi</a> using (local) <a href="https://huggingface.co/blog/ggml-org/decision-models-in-llamacpp">decision models in llama.cpp</a></li>
+<li><a href="https://docs.nvidia.com/openshell/latest/about/overview">NVIDIA OpenShell</a> and its <a href="https://www.1password.dev/environments/nvidia-openshell">1Password integration</a></li>
+</ul>
+</section>
+<section id="pi-virtual-models-using-local-decision-models-in-llama.cpp" class="level2">
+<h2 class="anchored" data-anchor-id="pi-virtual-models-using-local-decision-models-in-llama.cpp">Pi Virtual Models using local decision models in llama.cpp</h2>
+<p><a href="https://docs.pi.dev/latest/virtual-models">Virtual Models</a> in <a href="https://pi.dev/">Pi</a> let you select a single model acting as a router, picking the actual model for each request, for example a small model for quick questions and a large one for hard problems. Because of the limited resources of my MacBook Air M2, mine uses <a href="https://www.liquid.ai/">Liquid AI’s</a> <a href="https://www.liquid.ai/blog/d1-open">d1 Omni</a> as a local <a href="https://huggingface.co/blog/ggml-org/decision-models-in-llamacpp">decision model</a>, served via <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>. It routes each request to <a href="https://www.liquid.ai/blog/lfm3">LFM3 Omni</a> running locally as the small, to <a href="https://mistral.ai/news/mistral-small-4/">Mistral Small 4</a> as the medium model or to <a href="https://z.ai/blog/glm-5.3-flash">GLM-5.3</a> as the large one, always via <a href="https://openrouter.ai/business/eu">OpenRouter EU</a>.</p>
+</section>
+<section id="nvidia-openshell" class="level2">
+<h2 class="anchored" data-anchor-id="nvidia-openshell">NVIDIA OpenShell</h2>
+<p><a href="https://docs.nvidia.com/openshell/latest/about/overview">NVIDIA OpenShell</a> is an open-source runtime that puts AI agents like Claude Code or Codex in sandboxes, where policies control which files and network hosts the agent can reach. I ran Pi in it. A sandbox is a great way to overcome <a href="https://en.wikipedia.org/wiki/Security_theater">security theater</a> and actually control what your agent can and can’t do. The nice thing about the <a href="https://www.1password.dev/environments/nvidia-openshell">1Password integration</a> is that secrets stay entirely in 1Password: the agent inside only ever sees placeholders, and OpenShell’s gateway swaps in the real values for requests to hosts you approved.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>this-month-i-learned</category>
+  <guid>https://stefan.langenbach.online/posts/til-2026-11/</guid>
+  <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>Agentic engineering and DHH</title>
   <link>https://stefan.langenbach.online/posts/fpe-2026-09/</link>
   <description><![CDATA[ 

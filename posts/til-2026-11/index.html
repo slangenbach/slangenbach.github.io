@@ -6,9 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="dcterms.date" content="2026-12-04">
 <meta name="description" content="This month I learned: November 2026 edition">
 
-<title>Pi Virtual Models – Stefan Langenbach</title>
+<title>Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp – Stefan Langenbach</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -45,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-cf47d126379797e36bb26c573b9aeae2.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-95ce91f2727eeb5402834b82933829bc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-ece6c6a97c100e02b3a705e93d503116.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-95ce91f2727eeb5402834b82933829bc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e709733cf9153262ae5e0547fbb8cdce.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-6133e35548a76846fad03a03633db59e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-e709733cf9153262ae5e0547fbb8cdce.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -63,16 +64,15 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<meta name="quarto:status" content="draft">
 
 
-<meta property="og:title" content="Pi Virtual Models – Stefan Langenbach">
+<meta property="og:title" content="Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp – Stefan Langenbach">
 <meta property="og:description" content="This month I learned: November 2026 edition">
 <meta property="og:image" content="https://stefan.langenbach.online/assets/images/profile.jpg">
 <meta property="og:site_name" content="Stefan Langenbach">
 <meta property="og:image:height" content="795">
 <meta property="og:image:width" content="1095">
-<meta name="twitter:title" content="Pi Virtual Models – Stefan Langenbach">
+<meta name="twitter:title" content="Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp – Stefan Langenbach">
 <meta name="twitter:description" content="This month I learned: November 2026 edition">
 <meta name="twitter:image" content="https://stefan.langenbach.online/assets/images/profile.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -261,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top"><div id="quarto-draft-alert" class="alert alert-warning"><i class="bi bi-pencil-square"></i>Draft</div>
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
@@ -309,7 +309,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Pi Virtual Models</h1>
+<h1 class="title">Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp</h1>
   <div class="quarto-categories">
     <div class="quarto-category">this-month-i-learned</div>
   </div>
@@ -328,7 +328,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Invalid Date</p>
+      <p class="date">2026-12-04</p>
     </div>
   </div>
   
@@ -343,15 +343,17 @@ ul.task-list li input[type="checkbox"] {
 <section id="tldr" class="level2">
 <h2 class="anchored" data-anchor-id="tldr">TL;DR</h2>
 <ul>
-<li><a href="https://pi.dev/docs/latest/virtual-models">Virtual Models</a> in <a href="https://pi.dev/">Pi</a></li>
+<li><a href="https://docs.pi.dev/latest/virtual-models">Virtual Models</a> in <a href="https://pi.dev/">Pi</a> using (local) <a href="https://huggingface.co/blog/ggml-org/decision-models-in-llamacpp">decision models in llama.cpp</a></li>
+<li><a href="https://docs.nvidia.com/openshell/latest/about/overview">NVIDIA OpenShell</a> and its <a href="https://www.1password.dev/environments/nvidia-openshell">1Password integration</a></li>
 </ul>
 </section>
-<section id="pi-virtual-models" class="level2">
-<h2 class="anchored" data-anchor-id="pi-virtual-models">Pi Virtual Models</h2>
-<p><a href="https://pi.dev/docs/latest/virtual-models">Virtual Models</a> in the <a href="https://pi.dev/">Pi</a> coding agent let you select a single model while a router picks the actual model for each request, for example a small model for quick questions and a large one for hard problems.</p>
-<ul>
-<li>tbd</li>
-</ul>
+<section id="pi-virtual-models-using-local-decision-models-in-llama.cpp" class="level2">
+<h2 class="anchored" data-anchor-id="pi-virtual-models-using-local-decision-models-in-llama.cpp">Pi Virtual Models using local decision models in llama.cpp</h2>
+<p><a href="https://docs.pi.dev/latest/virtual-models">Virtual Models</a> in <a href="https://pi.dev/">Pi</a> let you select a single model acting as a router, picking the actual model for each request, for example a small model for quick questions and a large one for hard problems. Because of the limited resources of my MacBook Air M2, mine uses <a href="https://www.liquid.ai/">Liquid AI’s</a> <a href="https://www.liquid.ai/blog/d1-open">d1 Omni</a> as a local <a href="https://huggingface.co/blog/ggml-org/decision-models-in-llamacpp">decision model</a>, served via <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>. It routes each request to <a href="https://www.liquid.ai/blog/lfm3">LFM3 Omni</a> running locally as the small, to <a href="https://mistral.ai/news/mistral-small-4/">Mistral Small 4</a> as the medium model or to <a href="https://z.ai/blog/glm-5.3-flash">GLM-5.3</a> as the large one, always via <a href="https://openrouter.ai/business/eu">OpenRouter EU</a>.</p>
+</section>
+<section id="nvidia-openshell" class="level2">
+<h2 class="anchored" data-anchor-id="nvidia-openshell">NVIDIA OpenShell</h2>
+<p><a href="https://docs.nvidia.com/openshell/latest/about/overview">NVIDIA OpenShell</a> is an open-source runtime that puts AI agents like Claude Code or Codex in sandboxes, where policies control which files and network hosts the agent can reach. I ran Pi in it. A sandbox is a great way to overcome <a href="https://en.wikipedia.org/wiki/Security_theater">security theater</a> and actually control what your agent can and can’t do. The nice thing about the <a href="https://www.1password.dev/environments/nvidia-openshell">1Password integration</a> is that secrets stay entirely in 1Password: the agent inside only ever sees placeholders, and OpenShell’s gateway swaps in the real values for requests to hosts you approved.</p>
 
 
 </section>
