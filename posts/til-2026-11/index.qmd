@@ -1,23 +1,23 @@
 ---
-title: "Pi Virtual Models, Decision Models in llama.cpp and NVIDIA OpenShell"
+title: "Pi Virtual Models, NVIDIA OpenShell and decision models in llama.cpp"
 description: "This month I learned: November 2026 edition"
-date: "YYYY-MM-DD"
+date: "2026-12-04"
 categories: [this-month-i-learned]
-draft: true
+draft: false
 ---
 
 ## TL;DR
 
-- [Virtual Models][1] in [Pi][2] with [decision models in llama.cpp][3]
+- [Virtual Models][1] in [Pi][2] using (local) [decision models in llama.cpp][3]
 - [NVIDIA OpenShell][4] and its [1Password integration][5]
 
-## Pi Virtual Models
+## Pi Virtual Models using local decision models in llama.cpp
 
-[Virtual Models][1] in the [Pi][2] coding agent let you select a single model while a router picks the actual model for each request, for example a small model for quick questions and a large one for hard problems. That makes them a straightforward way to build your own model router. Because of my small MacBook Air M2, mine uses [Liquid AI's][6] [d1 Omni][7] (`LiquidAI/d1-Omni-2B-GGUF:Q8_0`) as a local [decision model][3], served via [llama.cpp][8]. It routes each request to [LFM3 Omni][9] running locally, to [Mistral Small 4][10] as the medium model or to [GLM-5.3][11] as the large one, both via [OpenRouter EU][12]. It matters to me because it makes (local) routing easy to implement.
+[Virtual Models][1] in [Pi][2] let you select a single model acting as a router, picking the actual model for each request, for example a small model for quick questions and a large one for hard problems. Because of the limited resources of my MacBook Air M2, mine uses [Liquid AI's][6] [d1 Omni][7] as a local [decision model][3], served via [llama.cpp][8]. It routes each request to [LFM3 Omni][9] running locally as the small, to [Mistral Small 4][10] as the medium model or to [GLM-5.3][11] as the large one, always via [OpenRouter EU][12].
 
 ## NVIDIA OpenShell
 
-[NVIDIA OpenShell][4] is an open-source runtime that runs AI agents like Claude Code, Codex or OpenCode in sandboxes, where policies control which files and network hosts the agent can reach. I ran Pi in it. A sandbox is a great way to overcome security theater and actually control what your agent can and can't do: network and file access, and keeping secrets from the agent. The nice thing about the [1Password integration][5] ([announcement][13]) is that secrets stay entirely in 1Password: the agent inside only ever sees placeholders, and OpenShell's gateway swaps in the real values for requests to hosts you approved.
+[NVIDIA OpenShell][4] is an open-source runtime that puts AI agents like Claude Code or Codex in sandboxes, where policies control which files and network hosts the agent can reach. I ran Pi in it. A sandbox is a great way to overcome [security theater][13] and actually control what your agent can and can't do. The nice thing about the [1Password integration][5] is that secrets stay entirely in 1Password: the agent inside only ever sees placeholders, and OpenShell's gateway swaps in the real values for requests to hosts you approved.
 
 
 [1]: https://docs.pi.dev/latest/virtual-models
@@ -32,4 +32,4 @@ draft: true
 [10]: https://mistral.ai/news/mistral-small-4/
 [11]: https://z.ai/blog/glm-5.3-flash
 [12]: https://openrouter.ai/business/eu
-[13]: https://1password.com/blog/1password-nvidia-openshell
+[13]: https://en.wikipedia.org/wiki/Security_theater
