@@ -21,6 +21,7 @@ Sources: the published Posts (`draft: false`) and the About page. Drafts on `mai
   - **Title:** the items' names, joined with commas and "and". Example: "Pi, Data-Intensive Applications and OpenCode".
   - **Description:** fixed per Series, for example "This month I learned: March 2026 edition". The templates in `posts/_templates/` hold it.
   - **TL;DR:** bullets, one per item, each with a link. FPE bullets name the guest and show: "[Building Pi][1] with Mario Zechner and Armin Ronacher".
+  - **FPE sections:** the heading is the episode's title, shortened when it is long: "Danger of AI SuperIntelligence". Refer to an episode by number as "episode 506", not "#506".
   - **Sections:** one `##` section per item, in TL;DR order. TIL sections run one paragraph, FPE and CMT sections one to three sentences.
   - **Intro (optional):** a Series Post may open with one paragraph on why the Series exists (see FPE April 2026, CMT November 2026).
 - **Standalone Post with an argument:** a TL;DR of one or two sentences, then `##` sections. Keep it under 400 words unless Stefan asks for more.
@@ -33,6 +34,7 @@ Sources: the published Posts (`draft: false`) and the About page. Drafts on `mai
 - **Reference style:** `[Quarto][1]` in the text, with all definitions at the bottom of the file after two blank lines, numbered in order of first use.
 - **Reuse a number** when the same target comes up again, also in the TL;DR.
 - **Internal links** point at the other Post's file: `[Cult Repo's][8]` with `[8]: ../cult-repo-movies/index.qmd`.
+- **Podcast hosts** are linked through their show, not a personal page: "[Google DeepMind: The Podcast][7], Hannah Fry talks with…".
 - **Episodes** link to the episode's own page on the show's site (`lexfridman.com/<guest>`) when it exists, otherwise to Apple Podcasts. Never to YouTube.
 - **Videos** use the shortcode `{{< video https://www.youtube.com/embed/… >}}` instead of a link.
 - **Check every link** before committing: it has to resolve, and it has to say what the sentence claims.
