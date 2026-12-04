@@ -35,88 +35,81 @@
     "text": "Dear reader,\nwelcome to my blog.\n\nThis is my second? attempt at publishing content regularly. The plan is to use this blog to document the things I learned (TIL). As I have a life outside work, I won’t do so on daily basis. Instead, my goal is create one post per month featuring the most important learnings. I promise not to use AI to generate the text you will read. This is an exercise in writing, not AI engineering.\nUpdate (November 2026): AI writes first drafts for me now. It never writes a post on its own: I rewrite and finish every one before it goes live.\nLooking forward to have you with me on this journey."
   },
   {
-    "objectID": "posts/fpe-2026-06/index.html",
-    "href": "posts/fpe-2026-06/index.html",
-    "title": "Kubernetes and Kelsey Hightower",
+    "objectID": "posts/fpe-2026-09/index.html",
+    "href": "posts/fpe-2026-09/index.html",
+    "title": "Agentic engineering and DHH",
     "section": "",
-    "text": "Kubernetes and retiring at the top with Kelsey Hightower"
+    "text": "Future of programming, AI and agentic engineering with DHH and Lex Fridman"
   },
   {
-    "objectID": "posts/fpe-2026-06/index.html#tldr",
-    "href": "posts/fpe-2026-06/index.html#tldr",
-    "title": "Kubernetes and Kelsey Hightower",
+    "objectID": "posts/fpe-2026-09/index.html#tldr",
+    "href": "posts/fpe-2026-09/index.html#tldr",
+    "title": "Agentic engineering and DHH",
     "section": "",
-    "text": "Kubernetes and retiring at the top with Kelsey Hightower"
+    "text": "Future of programming, AI and agentic engineering with DHH and Lex Fridman"
   },
   {
-    "objectID": "posts/fpe-2026-06/index.html#kubernetes-and-retiring-at-the-top",
-    "href": "posts/fpe-2026-06/index.html#kubernetes-and-retiring-at-the-top",
-    "title": "Kubernetes and Kelsey Hightower",
-    "section": "Kubernetes and retiring at the top",
-    "text": "Kubernetes and retiring at the top\nAnother gem from the Pragmatic Engineer Podcast. Kelsey Hightower talks about his unusual path into tech: he started as a self-taught technician installing DSL modems, ran his own computer store and ended up as a Distinguished Engineer at Google. Several of his career moves started with someone in a talk audience offering him a job. CoreOS, for example, hired him after watching him PXE-boot their OS live on stage.\nHe also covers the move from configuration management to containers and Kubernetes, and what it took to step back at the peak of his career. I especially liked how he talks about money: he treats it as a way to buy freedom, not as a status symbol. His take on AI is refreshingly people-first, and he’s careful about giving agents raw access to infrastructure without guardrails."
+    "objectID": "posts/fpe-2026-09/index.html#future-of-programming-ai-and-agentic-engineering",
+    "href": "posts/fpe-2026-09/index.html#future-of-programming-ai-and-agentic-engineering",
+    "title": "Agentic engineering and DHH",
+    "section": "Future of programming, AI and agentic engineering",
+    "text": "Future of programming, AI and agentic engineering\nIn his second conversation with Lex Fridman, DHH talks about programming with agents, vibe coding versus agentic engineering and how he builds Omarchy these days. I’m glued to the episode whenever he talks: the way he speaks and his attitude make it great to listen to, and it got me really excited to embrace AI.\nMy takeaway: try AI engineering, seriously. The episode made me try and adopt Skills for Real Engineers by Matt Pocock. They deserve their own TIL, so stay tuned."
   },
   {
-    "objectID": "posts/fpe-2026-04/index.html",
-    "href": "posts/fpe-2026-04/index.html",
-    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
+    "objectID": "posts/fpe-2026-05/index.html",
+    "href": "posts/fpe-2026-05/index.html",
+    "title": "Pi, Data-Intensive Applications and OpenCode",
     "section": "",
-    "text": "I have been an avid podcast listener for more than a decade. When I began listening, the podcast world was small: I was subscribing to a handful of indie podcasts focusing on technology, journalism, nonsense and everything in between. Episodes were released occasionally and it was easy to keep up with the shows. Today, podcasts are everywhere, and it’s much harder to keep up. The Favorite Podcast Episodes series is an attempt to recommend episodes actually worth listening to."
+    "text": "Building Pi with Mario Zechner and Armin Ronacher\nDesigning Data-Intensive Applications with Martin Kleppmann\nBuilding OpenCode with Dax Raad"
   },
   {
-    "objectID": "posts/fpe-2026-04/index.html#tldr",
-    "href": "posts/fpe-2026-04/index.html#tldr",
-    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
-    "section": "TL;DR",
-    "text": "TL;DR\n\nDHH on PE (c.f. DHH on Lex Friedman)\nMitchell Hashimoto on PE\nBuilding Claude Code with Boris Cherny on PE\nLast Invention: New episode on Wetware and an interview with Sam Altman’s attacker\nMonty: Python in Rust for AI with Samuel Colvin on Talk Python To Me"
-  },
-  {
-    "objectID": "posts/fpe-2026-04/index.html#dhh-on-pe",
-    "href": "posts/fpe-2026-04/index.html#dhh-on-pe",
-    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
-    "section": "DHH on PE",
-    "text": "DHH on PE\nConversations with David Heinerman Hanson (DHH) are always worth listening to. In this episode on the Pragmatic Engineer’s (PE) podcast, DHH talks about his journey agentic engineering journey."
-  },
-  {
-    "objectID": "posts/fpe-2026-04/index.html#mitchell-hashimoto-on-pe",
-    "href": "posts/fpe-2026-04/index.html#mitchell-hashimoto-on-pe",
-    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
-    "section": "Mitchell Hashimoto on PE",
-    "text": "Mitchell Hashimoto on PE\nAnother feature from the PE podcast with Mitchel Hashimoto about the history of Hashicorp, the attitude of major cloud providers, how he uses AI and Ghostty."
-  },
-  {
-    "objectID": "posts/fpe-2026-04/index.html#building-claude-code",
-    "href": "posts/fpe-2026-04/index.html#building-claude-code",
-    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
-    "section": "Building Claude Code",
-    "text": "Building Claude Code\nAn interview with the core developer of Claude Code - especially interesting because of the recent Claude Code leak."
-  },
-  {
-    "objectID": "posts/fpe-2026-04/index.html#last-invention-wetware",
-    "href": "posts/fpe-2026-04/index.html#last-invention-wetware",
-    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
-    "section": "Last Invention: Wetware",
-    "text": "Last Invention: Wetware\nAnother episode from the excellent Last Invention podcast on biological computers."
-  },
-  {
-    "objectID": "posts/fpe-2026-04/index.html#monty",
-    "href": "posts/fpe-2026-04/index.html#monty",
-    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
-    "section": "Monty",
-    "text": "Monty\nSamuel Colvin discusses Monty, a Python interpreter for AI agents written in Rust."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Stefan Langenbach",
+    "objectID": "posts/fpe-2026-05/index.html#tldr",
+    "href": "posts/fpe-2026-05/index.html#tldr",
+    "title": "Pi, Data-Intensive Applications and OpenCode",
     "section": "",
-    "text": "Hi, I’m Stefan 👋🏻  I’m the founder of byteCare.\n\nThis is where I write down what I learn while building AI platforms: monthly TIL notes, podcast picks, talks and the occasional find from around the web.\nIf not coding, I do functional training, enjoy cooking and love strong espresso. More about me →"
+    "text": "Building Pi with Mario Zechner and Armin Ronacher\nDesigning Data-Intensive Applications with Martin Kleppmann\nBuilding OpenCode with Dax Raad"
   },
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
+    "objectID": "posts/fpe-2026-05/index.html#building-pi",
+    "href": "posts/fpe-2026-05/index.html#building-pi",
+    "title": "Pi, Data-Intensive Applications and OpenCode",
+    "section": "Building Pi",
+    "text": "Building Pi\nI really liked this episode from the Pragmatic Engineer Podcast. Mario’s approach to building a simple, stable and reliable coding agent is a very welcome breath of fresh air in the overhyped AI coding tools landscape."
+  },
+  {
+    "objectID": "posts/fpe-2026-05/index.html#designing-data-intensive-applications",
+    "href": "posts/fpe-2026-05/index.html#designing-data-intensive-applications",
+    "title": "Pi, Data-Intensive Applications and OpenCode",
+    "section": "Designing Data-Intensive Applications",
+    "text": "Designing Data-Intensive Applications\nMartin Kleppmann’s book Designing Data-Intensive Applications is considered a classic in software development literature. I personally own a copy and am currently reading through it. While it was great to hear that Martin has published the second edition of the book, his thoughts regarding local-first software really caught my interest. If you want to find out more about the local-first concept, check out Cult Repo’s mini documentation:"
+  },
+  {
+    "objectID": "posts/fpe-2026-05/index.html#building-opencode",
+    "href": "posts/fpe-2026-05/index.html#building-opencode",
+    "title": "Pi, Data-Intensive Applications and OpenCode",
+    "section": "Building OpenCode",
+    "text": "Building OpenCode\nA great look behind the scenes of developing OpenCode, combined with a realistic take on using AI for software development."
+  },
+  {
+    "objectID": "posts/cult-repo-movies/index.html",
+    "href": "posts/cult-repo-movies/index.html",
+    "title": "Cult Repo tech documentaries",
     "section": "",
-    "text": "Agentic engineering and DHH\n\n\n\nfavorite-podcast-episodes\n\nai\n\n\n\n\nFavorite podcast episodes: September 2026 edition\n\n\n\n\n\n\n2026-09-28\n\n\n\n\n\n\n\n\n\n\n\n\nKubernetes and Kelsey Hightower\n\n\n\nfavorite-podcast-episodes\n\n\n\n\nFavorite podcast episodes: June 2026 edition\n\n\n\n\n\n\n2026-06-26\n\n\n\n\n\n\n\n\n\n\n\n\nCult Repo tech documentaries\n\n\n\ncult-repo\n\ndocumentary\n\n\n\n\nThe stories behind the technology we use and love\n\n\n\n\n\n\n2026-06-05\n\n\n\n\n\n\n\n\n\n\n\n\nPi, Data-Intensive Applications and OpenCode\n\n\n\nfavorite-podcast-episodes\n\n\n\n\nFavorite podcast episodes: May 2026 edition\n\n\n\n\n\n\n2026-05-30\n\n\n\n\n\n\n\n\n\n\n\n\nThe AI Doc\n\n\n\ndocumentary\n\nai\n\n\n\n\nA documentary about the risks and opportunities of AI\n\n\n\n\n\n\n2026-05-18\n\n\n\n\n\n\n\n\n\n\n\n\nDHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty\n\n\n\nfavorite-podcast-episodes\n\n\n\n\nFavorite podcast episodes: April 2026 edition\n\n\n\n\n\n\n2026-05-04\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto, Small Language Models, Self-Hosting\n\n\n\nthis-month-i-learned\n\n\n\n\nThis month I learned: March 2026 edition\n\n\n\n\n\n\n2026-04-10\n\n\n\n\n\n\n\n\n\n\n\n\nThe Last Invention\n\n\n\npodcast\n\nai\n\n\n\n\nA podcast series about the AI revolution\n\n\n\n\n\n\n2026-03-02\n\n\n\n\n\n\n\n\n\n\n\n\nHello World\n\n\n\n\n\n\nMy second attempt at blogging regularly.\n\n\n\n\n\n\n2026-02-26\n\n\n\n\n\nNo matching items"
+    "text": "I first discovered Cult Repo through the Node JS and Python documentaries back in 2024 and 2025. What I didn’t know, was that they have been creating software related documentaries (Kubernetes, Prometheus, Ruby, etc.) since 2018. Their most recent movies are about C++ and Java’s Spring Boot Framework. And although I never was a C++, nor Java developer, I really enjoyed both movies."
+  },
+  {
+    "objectID": "posts/ai-doc-movie/index.html",
+    "href": "posts/ai-doc-movie/index.html",
+    "title": "The AI Doc",
+    "section": "",
+    "text": "In his recent conversation with Sam Harris, Tristan Harris, which you might recall from The Social Dilemma, discusses the documentary The AI Doc. The movie investigates the risk and opportunities of AI by interviewing various researchers, CEOs and staff of the major AI labs. AFAIK the move is not yet available online, but the trailer already looks great."
+  },
+  {
+    "objectID": "imprint.html",
+    "href": "imprint.html",
+    "title": "Impressum",
+    "section": "",
+    "text": "Stefan Langenbach\nAm Hangeweiher 3\n52074 Aachen\n\n\nKontakt\nTelefon: +49-241-95704253\nE-Mail: hello@langenbach.online\n\nQuelle: e-Recht24.de"
   },
   {
     "objectID": "about.html",
@@ -168,81 +161,116 @@
     "text": "Get in touch\nWant to chat? Reach out on LinkedIn. You’ll find my code on GitHub and my talks on the Talks page."
   },
   {
-    "objectID": "imprint.html",
-    "href": "imprint.html",
-    "title": "Impressum",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "Stefan Langenbach\nAm Hangeweiher 3\n52074 Aachen\n\n\nKontakt\nTelefon: +49-241-95704253\nE-Mail: hello@langenbach.online\n\nQuelle: e-Recht24.de"
+    "text": "Danger of AI SuperIntelligence and how AI affects economic growth\n\n\n\nfavorite-podcast-episodes\n\nai\n\n\n\n\nFavorite podcast episodes: November 2026 edition\n\n\n\n\n\n\n2026-12-04\n\n\n\n\n\n\n\n\n\n\n\n\nAgentic engineering and DHH\n\n\n\nfavorite-podcast-episodes\n\nai\n\n\n\n\nFavorite podcast episodes: September 2026 edition\n\n\n\n\n\n\n2026-09-28\n\n\n\n\n\n\n\n\n\n\n\n\nKubernetes and Kelsey Hightower\n\n\n\nfavorite-podcast-episodes\n\n\n\n\nFavorite podcast episodes: June 2026 edition\n\n\n\n\n\n\n2026-06-26\n\n\n\n\n\n\n\n\n\n\n\n\nCult Repo tech documentaries\n\n\n\ncult-repo\n\ndocumentary\n\n\n\n\nThe stories behind the technology we use and love\n\n\n\n\n\n\n2026-06-05\n\n\n\n\n\n\n\n\n\n\n\n\nPi, Data-Intensive Applications and OpenCode\n\n\n\nfavorite-podcast-episodes\n\n\n\n\nFavorite podcast episodes: May 2026 edition\n\n\n\n\n\n\n2026-05-30\n\n\n\n\n\n\n\n\n\n\n\n\nThe AI Doc\n\n\n\ndocumentary\n\nai\n\n\n\n\nA documentary about the risks and opportunities of AI\n\n\n\n\n\n\n2026-05-18\n\n\n\n\n\n\n\n\n\n\n\n\nDHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty\n\n\n\nfavorite-podcast-episodes\n\n\n\n\nFavorite podcast episodes: April 2026 edition\n\n\n\n\n\n\n2026-05-04\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto, Small Language Models, Self-Hosting\n\n\n\nthis-month-i-learned\n\n\n\n\nThis month I learned: March 2026 edition\n\n\n\n\n\n\n2026-04-10\n\n\n\n\n\n\n\n\n\n\n\n\nThe Last Invention\n\n\n\npodcast\n\nai\n\n\n\n\nA podcast series about the AI revolution\n\n\n\n\n\n\n2026-03-02\n\n\n\n\n\n\n\n\n\n\n\n\nHello World\n\n\n\n\n\n\nMy second attempt at blogging regularly.\n\n\n\n\n\n\n2026-02-26\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "posts/ai-doc-movie/index.html",
-    "href": "posts/ai-doc-movie/index.html",
-    "title": "The AI Doc",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Stefan Langenbach",
     "section": "",
-    "text": "In his recent conversation with Sam Harris, Tristan Harris, which you might recall from The Social Dilemma, discusses the documentary The AI Doc. The movie investigates the risk and opportunities of AI by interviewing various researchers, CEOs and staff of the major AI labs. AFAIK the move is not yet available online, but the trailer already looks great."
+    "text": "Hi, I’m Stefan 👋🏻  I’m the founder of byteCare.\n\nThis is where I write down what I learn while building AI platforms: monthly TIL notes, podcast picks, talks and the occasional find from around the web.\nIf not coding, I do functional training, enjoy cooking and love strong espresso. More about me →"
   },
   {
-    "objectID": "posts/cult-repo-movies/index.html",
-    "href": "posts/cult-repo-movies/index.html",
-    "title": "Cult Repo tech documentaries",
+    "objectID": "posts/fpe-2026-04/index.html",
+    "href": "posts/fpe-2026-04/index.html",
+    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
     "section": "",
-    "text": "I first discovered Cult Repo through the Node JS and Python documentaries back in 2024 and 2025. What I didn’t know, was that they have been creating software related documentaries (Kubernetes, Prometheus, Ruby, etc.) since 2018. Their most recent movies are about C++ and Java’s Spring Boot Framework. And although I never was a C++, nor Java developer, I really enjoyed both movies."
+    "text": "I have been an avid podcast listener for more than a decade. When I began listening, the podcast world was small: I was subscribing to a handful of indie podcasts focusing on technology, journalism, nonsense and everything in between. Episodes were released occasionally and it was easy to keep up with the shows. Today, podcasts are everywhere, and it’s much harder to keep up. The Favorite Podcast Episodes series is an attempt to recommend episodes actually worth listening to."
   },
   {
-    "objectID": "posts/fpe-2026-05/index.html",
-    "href": "posts/fpe-2026-05/index.html",
-    "title": "Pi, Data-Intensive Applications and OpenCode",
+    "objectID": "posts/fpe-2026-04/index.html#tldr",
+    "href": "posts/fpe-2026-04/index.html#tldr",
+    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
+    "section": "TL;DR",
+    "text": "TL;DR\n\nDHH on PE (c.f. DHH on Lex Friedman)\nMitchell Hashimoto on PE\nBuilding Claude Code with Boris Cherny on PE\nLast Invention: New episode on Wetware and an interview with Sam Altman’s attacker\nMonty: Python in Rust for AI with Samuel Colvin on Talk Python To Me"
+  },
+  {
+    "objectID": "posts/fpe-2026-04/index.html#dhh-on-pe",
+    "href": "posts/fpe-2026-04/index.html#dhh-on-pe",
+    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
+    "section": "DHH on PE",
+    "text": "DHH on PE\nConversations with David Heinerman Hanson (DHH) are always worth listening to. In this episode on the Pragmatic Engineer’s (PE) podcast, DHH talks about his journey agentic engineering journey."
+  },
+  {
+    "objectID": "posts/fpe-2026-04/index.html#mitchell-hashimoto-on-pe",
+    "href": "posts/fpe-2026-04/index.html#mitchell-hashimoto-on-pe",
+    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
+    "section": "Mitchell Hashimoto on PE",
+    "text": "Mitchell Hashimoto on PE\nAnother feature from the PE podcast with Mitchel Hashimoto about the history of Hashicorp, the attitude of major cloud providers, how he uses AI and Ghostty."
+  },
+  {
+    "objectID": "posts/fpe-2026-04/index.html#building-claude-code",
+    "href": "posts/fpe-2026-04/index.html#building-claude-code",
+    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
+    "section": "Building Claude Code",
+    "text": "Building Claude Code\nAn interview with the core developer of Claude Code - especially interesting because of the recent Claude Code leak."
+  },
+  {
+    "objectID": "posts/fpe-2026-04/index.html#last-invention-wetware",
+    "href": "posts/fpe-2026-04/index.html#last-invention-wetware",
+    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
+    "section": "Last Invention: Wetware",
+    "text": "Last Invention: Wetware\nAnother episode from the excellent Last Invention podcast on biological computers."
+  },
+  {
+    "objectID": "posts/fpe-2026-04/index.html#monty",
+    "href": "posts/fpe-2026-04/index.html#monty",
+    "title": "DHH, Mitchell Hashimoto, Building Claude Code, Wetware and Monty",
+    "section": "Monty",
+    "text": "Monty\nSamuel Colvin discusses Monty, a Python interpreter for AI agents written in Rust."
+  },
+  {
+    "objectID": "posts/fpe-2026-06/index.html",
+    "href": "posts/fpe-2026-06/index.html",
+    "title": "Kubernetes and Kelsey Hightower",
     "section": "",
-    "text": "Building Pi with Mario Zechner and Armin Ronacher\nDesigning Data-Intensive Applications with Martin Kleppmann\nBuilding OpenCode with Dax Raad"
+    "text": "Kubernetes and retiring at the top with Kelsey Hightower"
   },
   {
-    "objectID": "posts/fpe-2026-05/index.html#tldr",
-    "href": "posts/fpe-2026-05/index.html#tldr",
-    "title": "Pi, Data-Intensive Applications and OpenCode",
+    "objectID": "posts/fpe-2026-06/index.html#tldr",
+    "href": "posts/fpe-2026-06/index.html#tldr",
+    "title": "Kubernetes and Kelsey Hightower",
     "section": "",
-    "text": "Building Pi with Mario Zechner and Armin Ronacher\nDesigning Data-Intensive Applications with Martin Kleppmann\nBuilding OpenCode with Dax Raad"
+    "text": "Kubernetes and retiring at the top with Kelsey Hightower"
   },
   {
-    "objectID": "posts/fpe-2026-05/index.html#building-pi",
-    "href": "posts/fpe-2026-05/index.html#building-pi",
-    "title": "Pi, Data-Intensive Applications and OpenCode",
-    "section": "Building Pi",
-    "text": "Building Pi\nI really liked this episode from the Pragmatic Engineer Podcast. Mario’s approach to building a simple, stable and reliable coding agent is a very welcome breath of fresh air in the overhyped AI coding tools landscape."
+    "objectID": "posts/fpe-2026-06/index.html#kubernetes-and-retiring-at-the-top",
+    "href": "posts/fpe-2026-06/index.html#kubernetes-and-retiring-at-the-top",
+    "title": "Kubernetes and Kelsey Hightower",
+    "section": "Kubernetes and retiring at the top",
+    "text": "Kubernetes and retiring at the top\nAnother gem from the Pragmatic Engineer Podcast. Kelsey Hightower talks about his unusual path into tech: he started as a self-taught technician installing DSL modems, ran his own computer store and ended up as a Distinguished Engineer at Google. Several of his career moves started with someone in a talk audience offering him a job. CoreOS, for example, hired him after watching him PXE-boot their OS live on stage.\nHe also covers the move from configuration management to containers and Kubernetes, and what it took to step back at the peak of his career. I especially liked how he talks about money: he treats it as a way to buy freedom, not as a status symbol. His take on AI is refreshingly people-first, and he’s careful about giving agents raw access to infrastructure without guardrails."
   },
   {
-    "objectID": "posts/fpe-2026-05/index.html#designing-data-intensive-applications",
-    "href": "posts/fpe-2026-05/index.html#designing-data-intensive-applications",
-    "title": "Pi, Data-Intensive Applications and OpenCode",
-    "section": "Designing Data-Intensive Applications",
-    "text": "Designing Data-Intensive Applications\nMartin Kleppmann’s book Designing Data-Intensive Applications is considered a classic in software development literature. I personally own a copy and am currently reading through it. While it was great to hear that Martin has published the second edition of the book, his thoughts regarding local-first software really caught my interest. If you want to find out more about the local-first concept, check out Cult Repo’s mini documentation:"
-  },
-  {
-    "objectID": "posts/fpe-2026-05/index.html#building-opencode",
-    "href": "posts/fpe-2026-05/index.html#building-opencode",
-    "title": "Pi, Data-Intensive Applications and OpenCode",
-    "section": "Building OpenCode",
-    "text": "Building OpenCode\nA great look behind the scenes of developing OpenCode, combined with a realistic take on using AI for software development."
-  },
-  {
-    "objectID": "posts/fpe-2026-09/index.html",
-    "href": "posts/fpe-2026-09/index.html",
-    "title": "Agentic engineering and DHH",
+    "objectID": "posts/fpe-2026-11/index.html",
+    "href": "posts/fpe-2026-11/index.html",
+    "title": "Danger of AI SuperIntelligence and how AI affects economic growth",
     "section": "",
-    "text": "Future of programming, AI and agentic engineering with DHH and Lex Fridman"
+    "text": "Danger of AI Superintelligence and the Future of Human Civilization with Daniel Kokotajlo and Lex Fridman\nReading between the data: AI & economic growth with Alex Imas and Hannah Fry"
   },
   {
-    "objectID": "posts/fpe-2026-09/index.html#tldr",
-    "href": "posts/fpe-2026-09/index.html#tldr",
-    "title": "Agentic engineering and DHH",
+    "objectID": "posts/fpe-2026-11/index.html#tldr",
+    "href": "posts/fpe-2026-11/index.html#tldr",
+    "title": "Danger of AI SuperIntelligence and how AI affects economic growth",
     "section": "",
-    "text": "Future of programming, AI and agentic engineering with DHH and Lex Fridman"
+    "text": "Danger of AI Superintelligence and the Future of Human Civilization with Daniel Kokotajlo and Lex Fridman\nReading between the data: AI & economic growth with Alex Imas and Hannah Fry"
   },
   {
-    "objectID": "posts/fpe-2026-09/index.html#future-of-programming-ai-and-agentic-engineering",
-    "href": "posts/fpe-2026-09/index.html#future-of-programming-ai-and-agentic-engineering",
-    "title": "Agentic engineering and DHH",
-    "section": "Future of programming, AI and agentic engineering",
-    "text": "Future of programming, AI and agentic engineering\nIn his second conversation with Lex Fridman, DHH talks about programming with agents, vibe coding versus agentic engineering and how he builds Omarchy these days. I’m glued to the episode whenever he talks: the way he speaks and his attitude make it great to listen to, and it got me really excited to embrace AI.\nMy takeaway: try AI engineering, seriously. The episode made me try and adopt Skills for Real Engineers by Matt Pocock. They deserve their own TIL, so stay tuned."
+    "objectID": "posts/fpe-2026-11/index.html#danger-of-ai-superintelligence",
+    "href": "posts/fpe-2026-11/index.html#danger-of-ai-superintelligence",
+    "title": "Danger of AI SuperIntelligence and how AI affects economic growth",
+    "section": "Danger of AI SuperIntelligence",
+    "text": "Danger of AI SuperIntelligence\nIn episode 506 of the Lex Fridman Podcast, Daniel Kokotajlo, an ex-OpenAI researcher, talks about his scenarios of where AI takes us. The more I listened, the less fringe and the more thought-provoking his scenarios became - especially after reading the Europe 2031 scenario. His words really resonated with me. I’m still undecided on how likely they are, but they are worth thinking about:\n\nAI 2027: his AI Futures Project’s scenario of superhuman AI arriving by 2027.\nAI 2040: the follow-up from the same team, with a later timeline.\nEurope 2031: a separate scenario of Europe sliding into irrelevance if it doesn’t build its own AI capacity."
+  },
+  {
+    "objectID": "posts/fpe-2026-11/index.html#reading-between-the-data",
+    "href": "posts/fpe-2026-11/index.html#reading-between-the-data",
+    "title": "Danger of AI SuperIntelligence and how AI affects economic growth",
+    "section": "Reading between the data",
+    "text": "Reading between the data\nOn Google DeepMind: The Podcast, Hannah Fry talks with Alex Imas about the economic impact of the AI revolution, from productivity and Solow’s paradox to entry-level jobs. A nice extension of the theme.\nThe takeaway: Massive change is coming, for better or worse."
   },
   {
     "objectID": "posts/last-invention-podcast/index.html",
