@@ -1,5 +1,5 @@
 ---
-title: "1Password Environments, OpenShell and Skills for Real Engineers"
+title: "1Password Environments and Skills for Real Engineers"
 description: "This month I learned: October 2026 edition"
 date: "YYYY-MM-DD"
 categories: [this-month-i-learned]
@@ -9,8 +9,7 @@ draft: true
 ## TL;DR
 
 - [1Password Environments][1]
-- [NVIDIA OpenShell][4] and its [1Password integration][2]
-- [Skills for Real Engineers][5] by Matt Pocock
+- [Skills for Real Engineers][2] by Matt Pocock
 
 ## 1Password Environments
 
@@ -18,24 +17,13 @@ draft: true
 
 - tbd
 
-## NVIDIA OpenShell
-
-[NVIDIA OpenShell][4] is an open-source runtime that runs AI agents like Claude Code, Codex or OpenCode in sandboxes. Policies control which files and network hosts the agent can reach.
-
-The [1Password integration][2] ([announcement][3]) hands secrets from an Environment to an OpenShell sandbox. The agent inside only ever sees placeholders, and OpenShell's gateway swaps in the real values for requests to hosts you approved.
-
-- tbd
-
 ## Skills for Real Engineers
 
-[Skills for Real Engineers][5] is [Matt Pocock's][6] collection of small, composable agent skills for coding agents, covering things like grilling you about a plan, test-driven development, code review and domain modeling. I set them up for this blog's repository.
+[Skills for Real Engineers][2] is [Matt Pocock's][3] collection of small, composable agent skills for coding agents, covering things like grilling you about a plan, test-driven development, code review and domain modeling. I set them up for this blog's repository.
 
 - tbd
 
 
 [1]: https://www.1password.dev/environments
-[2]: https://www.1password.dev/environments/nvidia-openshell
-[3]: https://1password.com/blog/1password-nvidia-openshell
-[4]: https://docs.nvidia.com/openshell/latest/about/overview
-[5]: https://github.com/mattpocock/skills
-[6]: https://www.mattpocock.com/
+[2]: https://github.com/mattpocock/skills
+[3]: https://www.mattpocock.com/
