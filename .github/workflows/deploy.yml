@@ -2,6 +2,15 @@ on:
   workflow_dispatch:
   push:
     branches: main
+    # Skip deploys when only files the site never renders change.
+    # A push that also touches a rendered file still deploys.
+    paths-ignore:
+      - "*.md" # root only: AGENTS.md, IDEAS.md, GLOSSARY.md, README.md
+      - "docs/**"
+      - ".claude/**"
+      - ".github/dependabot.yml"
+      - ".gitignore"
+      - "taskfile.yml"
 
 name: Publish website
 
