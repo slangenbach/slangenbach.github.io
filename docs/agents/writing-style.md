@@ -34,7 +34,7 @@ Sources: the published Posts (`draft: false`) and the About page. Drafts on `mai
 
 - **Link every tool, person, organisation, book and episode** the first time it appears, usually on the name itself.
 - **Reference style:** `[Quarto][1]` in the text, with all definitions at the bottom of the file after two blank lines, numbered in order of first use.
-- **One link per thing.** Skip secondary links like an announcement next to the docs. Do link a term a reader may not know, such as [security theater][13] to Wikipedia.
+- **One link per thing.** Skip secondary links like an announcement next to the docs. Do link a term a reader may not know, such as "security theater" to its Wikipedia article.
 - **Reuse a number** when the same target comes up again, also in the TL;DR.
 - **Internal links** point at the other Post's file: `[Cult Repo's][8]` with `[8]: ../cult-repo-movies/index.qmd`.
 - **Podcast hosts** are linked through their show, not a personal page: "[Google DeepMind: The Podcast][7], Hannah Fry talks with…".

@@ -13,7 +13,7 @@ draft: false
 
 ## Pi Virtual Models using local decision models in llama.cpp
 
-[Virtual Models][1] in [Pi][2] let you select a single model acting as a router, picking the actual model for each request, for example a small model for quick questions and a large one for hard problems. Because of the limited resources of my MacBook Air M2, mine uses [Liquid AI's][6] [d1 Omni][7] as a local [decision model][3], served via [llama.cpp][8]. It routes each request to [LFM3 Omni][9] running locally as the small, to [Mistral Small 4][10] as the medium model or to [GLM-5.3][11] as the large one, always via [OpenRouter EU][12].
+[Virtual Models][1] in [Pi][2] let you select a single model acting as a router, picking the actual model for each request, for example a small model for quick questions and a large one for hard problems. Because of the limited resources of my MacBook Air M2, mine uses [Liquid AI's][6] [d1 Omni][7] as a local [decision model][3], served via [llama.cpp][8]. It routes each request to [LFM3 Omni][9] running locally as the small model, to [Mistral Small 4][10] as the medium model or to [GLM-5.3][11] as the large one, always via [OpenRouter EU][12].
 
 ## NVIDIA OpenShell
 
