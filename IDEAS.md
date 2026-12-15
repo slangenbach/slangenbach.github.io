@@ -48,6 +48,13 @@ Ideas waiting to become Posts. The `capture-idea` skill adds them, the `write-po
 - **Said:** Add a blog post on agent substrate to the ideas.
 - **Links:** none
 
+### Huberman Lab episode
+
+- **Captured:** 2026-12-15
+- **Said:** Add this episode from Hubermanlab to the backlog. Fits TIL well, IMHO: https://podcasts.apple.com/de/podcast/huberman-lab/id1545953110?l=en-GB&i=1000807393588
+- **Links:** https://podcasts.apple.com/de/podcast/huberman-lab/id1545953110?l=en-GB&i=1000807393588
+- **Notes:** A podcast episode, filed under TIL at his request rather than FPE.
+
 ## FPE
 
 ## CMT
