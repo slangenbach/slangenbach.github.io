@@ -24,18 +24,19 @@ Proton's mission is great.
 
 You can't edit recurring events in Proton Calendar. For a business calendar full of recurring meetings, that's a dealbreaker.
 
-The usability issues are real, and I'm not a good fit for Proton's threat model.
+The usability issues are real, and I'm not a good fit for Proton's [threat model][3].
 
 - tbd
 
 ## Migrating away
 
-I moved my mail out with [Proton Mail Bridge][3] and [imapsync][4].
+I moved my mail out with [Proton Mail Bridge][4] and [imapsync][5].
 
 - TODO(Stefan): the link you wanted to add
 
 
 [1]: https://proton.me/business/blog/proton-workspace
 [2]: https://www.bytecare.tech
-[3]: https://proton.me/mail/bridge
-[4]: https://imapsync.lamiral.info/
+[3]: https://en.wikipedia.org/wiki/Threat_model
+[4]: https://proton.me/mail/bridge
+[5]: https://imapsync.lamiral.info/
