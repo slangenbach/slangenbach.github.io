@@ -55,6 +55,12 @@ Ideas waiting to become Posts. The `capture-idea` skill adds them, the `write-po
 - **Links:** https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman, https://podcasts.apple.com/de/podcast/huberman-lab/id1545953110?l=en-GB&i=1000807393588
 - **Notes:** A podcast episode, filed under TIL at his request rather than FPE.
 
+### Rex (superlogical.com)
+
+- **Captured:** 2026-12-17
+- **Said:** Add https://www.superlogical.com/rex as a TIL
+- **Links:** https://www.superlogical.com/rex
+
 ## FPE
 
 ## CMT
