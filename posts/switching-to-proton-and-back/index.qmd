@@ -32,7 +32,7 @@ The usability issues are real, and I'm not a good fit for Proton's [threat model
 
 I moved my mail out with [Proton Mail Bridge][4] and [imapsync][5].
 
-I'm not the first to leave: hernil wrote about [moving to Migadu][6] and [migrating with Docker and imapsync][7], and Matt Knight about [migrating to MXRoute][8].
+Others have migrated away from Proton too, for example to [Migadu][6] (with [Docker and imapsync][7]) or [MXRoute][8].
 
 
 [1]: https://proton.me/business/blog/proton-workspace
