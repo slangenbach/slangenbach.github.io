@@ -12,6 +12,8 @@ I chose [Proton Workspace][1] over Microsoft 365 at [bytecare][2]. I'm switching
 
 ## Why Proton
 
+Proton's mission is great.
+
 - tbd
 
 ## What worked
@@ -22,8 +24,18 @@ I chose [Proton Workspace][1] over Microsoft 365 at [bytecare][2]. I'm switching
 
 You can't edit recurring events in Proton Calendar. For a business calendar full of recurring meetings, that's a dealbreaker.
 
+The usability issues are real, and I'm not a good fit for Proton's threat model.
+
 - tbd
+
+## Migrating away
+
+I moved my mail out with [Proton Mail Bridge][3] and [imapsync][4].
+
+- TODO(Stefan): the link you wanted to add
 
 
 [1]: https://proton.me/business/blog/proton-workspace
 [2]: https://www.bytecare.tech
+[3]: https://proton.me/mail/bridge
+[4]: https://imapsync.lamiral.info/
