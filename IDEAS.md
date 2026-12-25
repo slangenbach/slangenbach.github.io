@@ -61,6 +61,13 @@ Ideas waiting to become Posts. The `capture-idea` skill adds them, the `write-po
 - **Said:** Add https://www.superlogical.com/rex as a TIL
 - **Links:** https://www.superlogical.com/rex
 
+### Anthropic episode (Lex Fridman Podcast)
+
+- **Captured:** 2026-12-25
+- **Said:** Add Lex Friedman/Anthropic episode to TIL. I was especially interested in  agent topologies, optimization of token spending, how several agents really only make sense if separate context windows are used; the bitter lesson paper, and how valuable it is to alwways understanding one layer deeper. An interesting thought was about programming one layer deeper, i.e. that agents could someday burn code directly into FPGAs
+- **Links:** none
+- **Notes:** A podcast episode, filed under TIL at his request rather than FPE.
+
 ## FPE
 
 ## CMT
