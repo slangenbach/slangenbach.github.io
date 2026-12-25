@@ -64,8 +64,8 @@ Ideas waiting to become Posts. The `capture-idea` skill adds them, the `write-po
 ### Anthropic episode (Lex Fridman Podcast)
 
 - **Captured:** 2026-12-25
-- **Said:** Add Lex Friedman/Anthropic episode to TIL. I was especially interested in  agent topologies, optimization of token spending, how several agents really only make sense if separate context windows are used; the bitter lesson paper, and how valuable it is to alwways understanding one layer deeper. An interesting thought was about programming one layer deeper, i.e. that agents could someday burn code directly into FPGAs
-- **Links:** none
+- **Said:** Add Lex Friedman/Anthropic episode to TIL. I was especially interested in  agent topologies, optimization of token spending, how several agents really only make sense if separate context windows are used; the bitter lesson paper, and how valuable it is to alwways understanding one layer deeper. An interesting thought was about programming one layer deeper, i.e. that agents could someday burn code directly into FPGAs / That's the episode: https://lexfridman.com/boris-cherny-katelyn-lesse/
+- **Links:** https://lexfridman.com/boris-cherny-katelyn-lesse/
 - **Notes:** A podcast episode, filed under TIL at his request rather than FPE.
 
 ## FPE
